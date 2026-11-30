@@ -5,7 +5,7 @@ This repository contains the research code, analytical workflows, and associated
 ## Repository Contents
 
 1. **Topic Modelling:** Code for LDA (200 topics).
-2. **LDAvis Visualisation:** Code for interactive visualisation of the 200-topic LDA model (Sievert & Shirley, 2014).
+2. **LDAvis (LDA Visualisation):** Code for interactive visualisation of the 200-topic LDA model (Sievert & Shirley, 2014).
    - **Inspect topic quality:** Examine whether the words associated with each topic form a coherent combination.
    - **Identify overlapping topics:** Determine whether some topics contain similar vocabularies.
    - **Interpret topics:** Examine the most relevant and distinctive terms before assigning descriptive topic labels.
